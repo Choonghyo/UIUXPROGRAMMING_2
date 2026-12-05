@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20260925-2">
-  <script src="script.js?v=20260925-2" defer></script>
+  <link rel="stylesheet" href="style.css?v=13">
+  <script src="script.js?v=13" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#top">
@@ -17,8 +17,13 @@
   </a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Re:hear 맨 위로">        <img src="assets/images/rehear-wordmark.png" alt="Re:hear" width="512" height="124"></a>
+      <a class="brand" href="#top" aria-label="Re:hear 맨 위로">        
+        <img src="assets/images/rehear-wordmark.png" alt="Re:hear" width="512" height="124">
+      </a>
 
+        <a class="sidebar-cta" href="#planner">
+        <span aria-hidden="true">+</span> 새 계획 만들기
+        </a>
       <button id="menu-toggle" class="menu-toggle" type="button"
       aria-controls="main-nav" aria-expanded="false">
       메뉴 열기
@@ -74,6 +79,13 @@
           <li class="progress-item"><span>2</span> 훈련 조건</li>
           <li class="progress-item"><span>3</span> 내용 확인</li>
         </ol>
+        <div class="draft-notice">
+        <p id="draft-status" role="status" aria-live="polite"></p>
+        <button id="draft-discard" class="button button-secondary"
+           type="button" hidden>
+          처음부터 입력하기
+        </button>
+        </div>
           <form id="plan-form" novalidate aria-busy="false">
           <div class="flow-step" data-step="1">
             <p class="step-kicker">STEP 01 / 발표 정보</p>
@@ -81,7 +93,7 @@
             <p class="step-description">계획을 다시 찾을 수 있도록 제목을 적어 주세요.</p>
             <div class="field" id="title-field">
               <label for="presentation-title">발표 제목 <span class="required">필수</span></label>
-                <input id="presentation-title" name="title" type="text"minlength="2" maxlength="60" required
+                <input id="presentation-title" name="title" type="text" minlength="2" maxlength="60" required
                 placeholder="예: 다음 주 프로젝트 발표"
                 aria-describedby="title-help title-count title-error">
                 <div class = "field-meta">
